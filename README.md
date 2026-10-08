@@ -5,6 +5,15 @@ Streamlit приложения которые не страшно выложит
 
 сейчас только https://example-sin.streamlit.app
 
+Дальняя зона CST (текст `.txt` / `.ffs`, бинарный `.ffm` не читается):
+
+```bash
+streamlit run private_for_public/ffm_example.py
+streamlit run private_for_public/ffm_example_eps.py
+```
+
+Разбор файла — `CST_Pro/ffm_parser.py`. Выбор прогона подковы берёт индекс из `CST_Pro/horseshoe_results_index.py`.
+
 
 так же потом добавлю несколько точек входа
 
